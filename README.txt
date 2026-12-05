@@ -21,7 +21,7 @@ Things to review before launch
 - Station prices, plans, mechanic listings and dashboard figures are sample data from the app designs.
 - Several photos were cropped from mockups and are low resolution: replace the files in assets/ with sharper
   originals (keep the same file names).
-- Contact form (page #contact, also on Home and Support) does NOT send yet. In index.html set
-  FORM_ENDPOINT (a form service that accepts a JSON POST) or CONTACT_EMAIL, then send a real test.
+- Contact form (page #contact, also on Home and Support) posts to Formspree (FORM_ENDPOINT in index.html).
+  Send one real test from the live site and confirm it arrives. The public email is info@evmos.com.
 - New wording from the redesign is mostly English only and needs adding to the D translations.
 - Home and page headers now use photos full screen: supply originals at least 2400px wide.
