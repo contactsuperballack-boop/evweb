@@ -12,7 +12,7 @@ Files
 Hosting
 Upload the whole folder to any static host (Netlify, Vercel, GitHub Pages, cPanel). No build step or server
 configuration is needed because pages use #hash links.
-The site loads Google Fonts (Space Grotesk, IBM Plex Mono), so it needs an internet connection for the fonts.
+The site loads Google Fonts (Manrope; the animation also uses IBM Plex Mono if installed), so it needs an internet connection for the fonts.
 
 Things to review before launch
 - Phone number is hidden behind "Speak with EVMOS" buttons (search for the N variable in index.html).
@@ -21,4 +21,7 @@ Things to review before launch
 - Station prices, plans, mechanic listings and dashboard figures are sample data from the app designs.
 - Several photos were cropped from mockups and are low resolution: replace the files in assets/ with sharper
   originals (keep the same file names).
-- No contact form yet: add one once a business email or form service is chosen.
+- Contact form (page #contact, also on Home and Support) does NOT send yet. In index.html set
+  FORM_ENDPOINT (a form service that accepts a JSON POST) or CONTACT_EMAIL, then send a real test.
+- New wording from the redesign is mostly English only and needs adding to the D translations.
+- Home and page headers now use photos full screen: supply originals at least 2400px wide.
