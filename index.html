@@ -3,6 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>EVMOS – Charge. Power. Grow.</title>
+<meta name="description" content="EVMOS builds EV charging, solar and battery storage for drivers, fleets, property owners and investors in Abuja and across Africa.">
+<meta name="theme-color" content="#05070b"><link rel="icon" href="assets/logo.png" type="image/png"><link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="EVMOS"><meta property="og:title" content="EVMOS – Charge. Power. Grow."><meta property="og:description" content="EV charging, solar and battery storage for Abuja and Africa."><meta property="og:image" content="assets/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"EVMOS","email":"info@evmos.com","description":"EV charging, solar and battery storage infrastructure","address":{"@type":"PostalAddress","addressLocality":"Abuja","addressCountry":"NG"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -241,6 +245,42 @@ section{padding:68px 0}.wrap{padding:0 20px}.hero{padding:calc(var(--hh) + 40px)
 @media(max-width:340px){.stats{grid-template-columns:1fr;gap:14px}}
 @media(prefers-reduced-motion:reduce){.batt.live i{animation:none}}
 #hc{min-height:40px;padding:8px 20px;font-size:14px}@media(max-width:960px){header #hc{display:none}}
+/* ===== Apple-style footer ===== */
+footer{background:#0b0d11;border-top:1px solid var(--line);padding:28px 0 24px;font-size:12px;line-height:1.5;color:#98a2ad;overflow:visible}
+footer .wrap{max-width:1040px}footer a{color:#c9d1d9}footer a:hover{text-decoration:underline;color:#fff}
+.fnote{padding-bottom:14px;border-bottom:1px solid var(--line)}.fnote p{margin:0 0 8px}
+.crumb{display:flex;gap:10px;align-items:center;padding:14px 0}.crumb img{height:16px;width:auto}
+.fdir{display:grid;grid-template-columns:repeat(5,1fr);gap:0 20px;padding:6px 0 18px}
+.fdir h3{margin:0 0 4px;font-size:12px;font-weight:700;color:#f3f6f9;line-height:1.4}.fg2+.fg2{margin-top:22px}
+.fdir h3 button{all:unset;display:block;cursor:default}.fdir ul{list-style:none;margin:0;padding:0}.fdir li{padding:4px 0;overflow-wrap:anywhere}.fdir li .btn{all:unset;cursor:pointer;color:#c9d1d9}
+.fmore{padding:12px 0;border-bottom:1px solid var(--line)}.fmore a{color:var(--cy);text-decoration:underline}
+.fbar{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding-top:14px}
+@media(max-width:960px){.fdir{display:block;padding:0}.fg2+.fg2{margin:0}.fg2{border-bottom:1px solid var(--line)}
+.fdir h3{margin:0}.fdir h3 button{box-sizing:border-box;display:flex;justify-content:space-between;width:100%;padding:13px 0;cursor:pointer;font-weight:500}.fdir h3 button::after{content:"+";font-size:18px;line-height:1;transition:transform .25s}.fdir h3 button[aria-expanded=true]::after{transform:rotate(45deg)}.fdir h3 button:focus-visible{outline:2px solid var(--cy)}
+.fdir ul{display:none;padding:0 0 10px 12px}.fdir ul.open{display:block}.fdir li{padding:8px 0;font-size:14px}}
+@media(min-width:961px){.fdir h3 button{pointer-events:none}}
+/* ===== Motion ===== */
+@media(prefers-reduced-motion:no-preference){
+.panel>img,.hero .pic{animation:settle 2.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero h1,.hero .lead,.hero .cta,.panel:first-child h1,.panel:first-child p,.panel:first-child .cta{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead,.panel:first-child p{animation-delay:.12s}.hero .cta,.panel:first-child .cta{animation-delay:.24s}
+@keyframes rise{from{opacity:0;translate:0 36px}to{opacity:1;translate:0 0}}
+#stg img{animation:settle 1.2s cubic-bezier(.2,.7,.2,1) both}#stg>div{animation:rise .6s both}
+.links a{transition:opacity .9s var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),border-color .2s,translate .25s}.links a:hover{translate:0 -4px}
+.phn img{animation:float 6s ease-in-out infinite}@keyframes float{50%{translate:0 -12px}}
+.btn:active{scale:.97}
+}
+/* ===== Scroll story ===== */
+.flow{height:420svh;padding:0}.flow .stk{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding:calc(var(--hh) + 12px) 0 20px}
+.flow .in2{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;width:100%}
+.flow h2{margin:0 0 28px}.stps{display:grid}.stp{grid-area:1/1;opacity:0;translate:0 14px;transition:opacity .45s,translate .45s;pointer-events:none}.stp.on{opacity:1;translate:0 0}
+.stp h3{margin:0 0 8px;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em;line-height:1.15}.stp p{margin:0;color:var(--mu);max-width:420px}
+.bars{display:flex;gap:6px;margin-top:28px;max-width:420px}.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}.bars i b{display:block;height:100%;width:0;background:var(--cy)}
+.flow svg{width:100%;height:auto;max-height:64svh;display:block}.flow svg text{font-family:Manrope,system-ui,sans-serif}
+.flow .fl{stroke-dasharray:5 7}.flow .on .fl{animation:fl 1s linear infinite}@keyframes fl{to{stroke-dashoffset:-24}}
+@media(max-width:960px){.flow{height:380svh}.flow .in2{grid-template-columns:1fr;gap:12px}.flow svg{order:-1;max-height:38svh}.flow h2{margin-bottom:12px;font-size:26px}.bars{margin-top:16px}.flow .stp p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.flow{height:auto;padding:68px 0}.flow .stk{position:static;height:auto}.stps{display:block}.stp{opacity:1;translate:none;margin-bottom:20px}.bars{display:none}.flow .on .fl{animation:none}}
 </style></head><body>
 <div id="pg"></div>
 <header><div class="wrap">
@@ -274,8 +314,17 @@ var TITLES={contact:"Contact",fleets:"Businesses and fleets",investors:"Investor
 var $=function(i){return document.getElementById(i)},nav=$("nav"),app=$("app"),timers=[];
 nav.innerHTML=M.map(function(m){return m[1]?'<div class="g"><button aria-haspopup="true">'+m[0]+'</button><div class="dd">'+m[1].map(function(x){return '<a href="#'+x[0]+'">'+x[1]+(x[2]?'<small>'+x[2]+'</small>':'')+'</a>'}).join("")+'</div></div>':'<div class="g"><a href="#'+m[2]+'">'+m[0]+'</a></div>'}).join("");
 $("lg").innerHTML=LOGO+"EVMOS";
-var L=function(g){return g.map(function(x){return '<a class="l" href="#'+x[0]+'">'+x[1]+'</a>'}).join("")};
-$("ft").innerHTML='<div class="wrap"><div class="fx"><div><a class="logo" href="#home">'+LOGO+'EVMOS</a><p>Africa’s Intelligent Mobility Infrastructure for EV Charging. Abuja, Nigeria · 2026.</p><p><a href="mailto:info@evmos.com">info@evmos.com</a></p><button class="btn gh rvl" style="margin-top:22px">Speak with EVMOS</button></div><div class="fcols"><div><h5>Solutions</h5>'+L(M[0][1])+'</div><div><h5>Infrastructure and energy</h5>'+L(M[1][1].concat(M[2][1]))+'</div><div><h5>Company</h5>'+L(M[3][1].concat([["support","Support"]]))+'</div></div></div><div class="fbig" aria-hidden="true">EVMOS</div><div class="fb"><span>© 2026 EVMOS</span><span>Powering the future. Together.</span></div></div>';
+var L=function(h,g){return '<div class="fg2"><h3><button type="button" aria-expanded="false">'+h+'</button></h3><ul>'+g.map(function(x){return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'}).join("")+'</ul></div>'};
+var col=function(){return '<div>'+[].join.call(arguments,"")+'</div>'};
+$("ft").innerHTML='<div class="wrap"><div class="fnote"><p>Charging times, ranges, prices, plans, station details and dashboard figures on this site are illustrative or sample data. Your vehicle, charger and tariff will change the result.</p><p>Africa’s Intelligent Mobility Infrastructure for EV Charging.</p></div>'
++'<nav class="crumb" aria-label="Breadcrumb"><a href="#home" aria-label="EVMOS home">'+LOGO+'</a><span aria-hidden="true">›</span><a href="#home">EVMOS</a><span id="crs" aria-hidden="true">›</span><span id="crb"></span></nav>'
++'<div class="fdir">'+col(L("Solutions",M[0][1]))+col(L("Infrastructure",M[1][1]))+col(L("Energy Integration",M[2][1]),L("The app",[["drivers","Find a charger"],["drivers","Plans"]]))+col(L("Company",M[3][1]))+col(L("Support",[["support","Common questions"],["contact","Contact"],["home-charging","Book an installation"],["property","Request a site assessment"]]))+'</div>'
++'<div class="fmore">More ways to reach us: <a href="#contact">send a message</a> or email <a href="mailto:info@evmos.com">info@evmos.com</a>.</div>'
++'<div class="fbar"><span>© 2026 EVMOS. All rights reserved.</span><span>Powering the future. Together.</span><span>Abuja, Nigeria</span></div></div>';
+[].forEach.call($("ft").querySelectorAll(".fdir h3 button"),function(b){b.onclick=function(){var o=b.parentNode.nextSibling.classList.toggle("open");b.setAttribute("aria-expanded",o)}});
+var calm=matchMedia("(prefers-reduced-motion:reduce)"),tick=0;
+function drift(){tick=0;drawFlow();if(calm.matches)return;[].forEach.call(app.querySelectorAll(".panel>img,.hero .pic"),function(i){var r=i.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var k=Math.max(-1,Math.min(1,r.top/innerHeight));i.style.translate="0 "+(-k*7)+"%";i.style.scale=1+Math.abs(k)*.16})}
+window.addEventListener("scroll",function(){if(!tick)tick=requestAnimationFrame(drift)},{passive:true});
 [].forEach.call(nav.querySelectorAll(".g>button"),function(b){b.onclick=function(){var g=b.parentNode,o=g.classList.contains("open");[].forEach.call(nav.children,function(c){c.classList.remove("open")});if(!o)g.classList.add("open")}});
 var mb=$("mb"),hd=document.querySelector("header");function menu(o){nav.classList.toggle("on",o);hd.classList.toggle("menu",o);mb.setAttribute("aria-expanded",o);mb.textContent=o?"Close":"Menu";document.documentElement.style.overflow=o?"hidden":""}mb.onclick=function(){menu(!nav.classList.contains("on"))};nav.addEventListener("click",function(e){if(e.target.closest("a")){menu(false);if(document.activeElement)document.activeElement.blur()}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){menu(false);[].forEach.call(nav.children,function(c){c.classList.remove("open")})}});matchMedia("(min-width:961px)").addEventListener("change",function(){menu(false)});
 function go(id){var e=$(id);if(e)window.scrollTo({top:e.getBoundingClientRect().top+scrollY-130,behavior:"smooth"})}
@@ -302,13 +351,30 @@ go.onclick=function(){if(raf){calc();return}var a=+fr.value,b=+to.value;if(match
 calc()}
 function who(){return '<section><div class="wrap"><p class="shh">Who we work with</p><div class="who" role="tablist" id="who">'+AU.map(function(a,i){return '<button type="button" role="tab" aria-selected="'+(!i)+'" data-i="'+i+'">'+a[0]+'</button>'}).join("")+'</div><div class="stage" id="stg" role="tabpanel"></div></div></section>'}
 function bindWho(){var w=$("who");if(!w)return;function set(i){var a=AU[i];[].forEach.call(w.children,function(b,j){b.setAttribute("aria-selected",j===i)});$("stg").innerHTML='<img src="'+IMG[a[2]]+'" alt=""><div><h3>'+a[3]+'</h3><p>'+a[4]+'</p><a class="btn" href="#'+a[1]+'">'+a[5]+'</a></div>';tr($("stg"))}[].forEach.call(w.children,function(b){b.onclick=function(){set(+b.dataset.i)}});set(0)}
+function flow(){var sc=[["Plug in","Connect the cable. The charger and the car agree a safe charging speed."],["Power arrives","Solar, grid and battery storage feed one charger, balanced by the energy system."],["Charge","The battery fills quickly to 80%, then slows to protect itself."],["Pay and go","Pay in the app, check your receipt and drive off."]];
+var src=[["Solar",60,'<circle cx="60" cy="66" r="5" fill="none" stroke="#12d3ea" stroke-width="2"/>'],["Grid",135,'<path d="M138 56l-8 12h6l-3 10 9-13h-6z" fill="#12d3ea"/>'],["Storage",210,'<rect x="203" y="61" width="14" height="10" rx="2" fill="none" stroke="#12d3ea" stroke-width="2"/>']];
+return '<section class="flow" id="flow"><div class="stk"><div class="wrap in2"><div><h2>How a charge works</h2><div class="stps">'+sc.map(function(x){return '<div class="stp"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>'}).join("")+'</div><div class="bars" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div></div>'
++'<svg viewBox="30 10 740 375" role="img" aria-label="Illustration of an electric car charging from an EVMOS charger, powered by solar, grid and storage"><line x1="20" y1="372" x2="780" y2="372" stroke="rgba(255,255,255,.18)" stroke-width="2"/>'
++'<g id="fsr" opacity="0">'+src.map(function(x){return '<text x="'+x[1]+'" y="30" text-anchor="middle" font-size="13" fill="#a3b0bf">'+x[0]+'</text><circle cx="'+x[1]+'" cy="66" r="20" fill="#0b1119" stroke="rgba(18,211,234,.5)"/>'+x[2]}).join("")
++'<path class="fl" d="M60 86V108H135V138" fill="none" stroke="#12d3ea" stroke-width="2"/><path class="fl" d="M135 86V138" fill="none" stroke="#12d3ea" stroke-width="2"/><path class="fl" d="M210 86V108H135" fill="none" stroke="#12d3ea" stroke-width="2"/></g>'
++'<rect x="90" y="138" width="90" height="234" rx="14" fill="#0b1119" stroke="#12d3ea" stroke-width="2"/><rect x="108" y="160" width="54" height="42" rx="6" fill="#06222a"/><path d="M137 168l-9 14h7l-3 12 11-16h-7z" fill="#12d3ea"/><circle cx="135" cy="236" r="6" fill="#12d3ea" opacity=".5"/>'
++'<path id="fcb" d="M180 262C300 262 390 336 522 318" pathLength="1" fill="none" stroke="#12d3ea" stroke-width="5" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"/>'
++'<path d="M548 300C548 282 566 276 580 262L606 238Q612 232 622 232H690Q702 232 712 244L734 276Q752 284 752 304V338H548Z" fill="#101a26" stroke="rgba(255,255,255,.35)" stroke-width="2"/><path d="M618 244H686L706 274H600Z" fill="#06222a"/><circle cx="522" cy="318" r="6" fill="#12d3ea" stroke="#06222a" stroke-width="2"/>'
++'<circle cx="590" cy="348" r="24" fill="#05070b" stroke="rgba(255,255,255,.4)" stroke-width="4"/><circle cx="710" cy="348" r="24" fill="#05070b" stroke="rgba(255,255,255,.4)" stroke-width="4"/>'
++'<text x="548" y="150" font-size="52" font-weight="600" fill="#f3f6f9" letter-spacing="-2"><tspan id="fpc">20</tspan><tspan font-size="24" fill="#a3b0bf">%</tspan></text><rect x="548" y="166" width="200" height="22" rx="11" fill="rgba(255,255,255,.1)"/><rect id="fbt" x="548" y="166" width="40" height="22" rx="11" fill="#12d3ea"/>'
++'<g id="fpy" opacity="0"><rect x="548" y="34" width="200" height="40" rx="20" fill="#12d3ea"/><text x="648" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#04161a">Paid ₦10,080</text></g></svg></div></div></section>'}
+function drawFlow(){var s=$("flow");if(!s)return;var r=s.getBoundingClientRect(),c=function(v){return Math.max(0,Math.min(1,v))},p=calm.matches?1:c(-r.top/(r.height-innerHeight));
+$("fcb").style.strokeDashoffset=1-c(p/.18);var o=c((p-.18)/.08);$("fsr").setAttribute("opacity",o);$("fsr").classList.toggle("on",o>0);
+var q=20+60*c((p-.45)/.35);$("fpc").textContent=Math.round(q);$("fbt").setAttribute("width",200*q/100);$("fpy").setAttribute("opacity",c((p-.84)/.08));
+var i=p<.18?0:p<.45?1:p<.84?2:3,st=s.querySelectorAll(".stp"),bs=s.querySelectorAll(".bars b"),e=[.18,.45,.84,1],b=[0,.18,.45,.84];
+[].forEach.call(st,function(x,j){x.classList.toggle("on",j===i)});[].forEach.call(bs,function(x,j){x.style.width=100*c((p-b[j])/(e[j]-b[j]))+"%"})}
 function home(){return panel("d","h1","<em>Your EV journey.</em> <em>Better connected.</em>","Charging, solar and storage for Abuja and Africa, tied together by one app.","#drivers","Find charging","#infrastructure","Build a charging business","62% center")
 +sim()
 +panel("h","h2","Home charging","Start every day with a full battery.","#contact","Book an installation","#home-charging","Learn more","40% center")
 +panel("c","h2","Commercial spaces (CaaS)","Turn your parking into a charging destination.","#contact","Request a site assessment","#property","Learn more")
 +panel("s","h2","Businesses and fleets","Charging access and reporting that work for your business.","#contact","Talk to fleet sales","#fleets","Learn more","64% center")
 +who()
-+'<section><div class="wrap"><p class="shh">Watch a charge</p><div class="an-wrap">'+AN+'</div></div></section>'
++flow()
 +appshow("paper")
 +'<section><div class="wrap"><p class="shh">What we do</p><div class="links">'+[["charging","Public charging","DC fast and AC across Abuja"],["infrastructure","Charging infrastructure","From empty site to destination"],["network","Network management","One platform for every charger"],["energy","Energy integration","Solar, storage and generation"],["solar","Solar installations","Canopies and rooftop systems"],["batteries","Batteries and storage","Power through outages"]].map(function(x){return '<a href="#'+x[0]+'"><b>'+x[1]+'</b><span>'+x[2]+'</span></a>'}).join("")+'</div></div></section>'
 +'<section class="paper"><div class="wrap"><p class="shh">From first call to first charge</p>'+st()+'</div></section>'
@@ -422,9 +488,10 @@ function aboutT(){var A=[["Charge","Reliable DC and AC charging for drivers, fle
 function bindT(){var b=$("ab"),im=$("abi");[].forEach.call(b.children,function(x){x.onclick=function(){var i=+x.dataset.i;[].forEach.call(b.children,function(y,j){y.setAttribute("aria-pressed",j===i)});im.style.opacity=0;setTimeout(function(){im.src=IMG[window.AB[i][2]];im.style.opacity=1},160)}})}
 var EW=[["EV driver",["Find or plan charging","The mechanic line","A home charger","The EV shop"]],["Business or fleet",["Corporate charging access","Dedicated fleet charging","Charging reports"]],["Property owner",["Charging-as-a-Service (CaaS) for my space","A site assessment"]],["Station owner",["A new charging station","Upgrading an existing station","Solar and battery storage"]],["Investor or partner",["Infrastructure investment","An equipment or energy partnership","A network operations partnership"]]];
 var io=window.IntersectionObserver?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"}):null;
-function reveal(){[].forEach.call(app.querySelectorAll(".rv"),function(e){io?io.observe(e):e.classList.add("in")})}
+function reveal(){[].forEach.call(app.querySelectorAll(".panel:not(:first-child)>div,.sim .wrap>*,.shh,.links a,.steps>div,.who,.stage,.an-wrap,.cf>div,.cf form,.pm>div,.ct .wrap"),function(e){e.classList.add("rv");var i=[].indexOf.call(e.parentNode.children,e);if(e.matches(".links a,.steps>div,.pm>div"))e.style.setProperty("--d",i*.08+"s")});[].forEach.call(app.querySelectorAll(".rv"),function(e){io?io.observe(e):e.classList.add("in")})}
 function route(){timers.forEach(clearInterval);timers=[];var k=location.hash.slice(1),p=P[k];var h=CU[k]?CU[k]():p?page(k):home();app.innerHTML=h;document.title=(TITLES[k]||(p&&p.t)||"Charge. Power. Grow.")+" – EVMOS";window.scrollTo({top:0,behavior:"instant"});menu(false);[].forEach.call(nav.children,function(c){c.classList.remove("open")});
-if(!k||(!p&&!TITLES[k]))bindHome();if(k==="infrastructure"){bindD();bindN()}else if(k==="energy"){bindD();bindW("size")}else if(p&&p.w){p.w==="net"?bindN():bindW(p.w)}bindA();if(k==="drivers"){bindS();bindM()}if(k==="charging")bindS();if(k==="solar"||k==="batteries")bindD();if(k==="about")bindT();bindC();if(k==="fleets")bindF();if(k==="investors")bindI();reveal();tr(document.body);sc()}
+if(!k||(!p&&!TITLES[k]))bindHome();if(k==="infrastructure"){bindD();bindN()}else if(k==="energy"){bindD();bindW("size")}else if(p&&p.w){p.w==="net"?bindN():bindW(p.w)}bindA();if(k==="drivers"){bindS();bindM()}if(k==="charging")bindS();if(k==="solar"||k==="batteries")bindD();if(k==="about")bindT();bindC();if(k==="fleets")bindF();if(k==="investors")bindI();var here=k&&(TITLES[k]||(p&&p.t));$("crb").textContent=here||"";$("crs").hidden=!here;reveal();tr(document.body);sc();drift();if(routed&&!calm.matches&&app.animate)app.animate([{opacity:0},{opacity:1}],{duration:450,easing:"ease-out"});routed=true}
+var routed=false;
 function sc(){var y=window.scrollY;hd.classList.toggle("solid",y>24||!app.querySelector(".panel,.hero .fr"));var h=document.documentElement.scrollHeight-innerHeight;$("pg").style.width=(h>0?y/h*100:0)+"%"}
 window.addEventListener("scroll",sc,{passive:true});window.addEventListener("hashchange",route);route();
 </script>

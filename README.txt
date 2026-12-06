@@ -25,3 +25,10 @@ Things to review before launch
   Send one real test from the live site and confirm it arrives. The public email is info@evmos.com.
 - New wording from the redesign is mostly English only and needs adding to the D translations.
 - Home and page headers now use photos full screen: supply originals at least 2400px wide.
+
+Added in the elevate pass:
+- Footer rebuilt in an Apple-style layout; page motion (hero settle, scroll drift, staged reveals).
+- Home page "How a charge works": pinned, scroll-driven drawn animation (function flow in index.html).
+- Search/sharing tags in <head>. Before launch, change og:image to the full address of assets/share.jpg
+  (for example https://yourdomain.com/assets/share.jpg), otherwise link previews may not show the image.
+- Privacy and Terms pages are not written yet and need legal review.
