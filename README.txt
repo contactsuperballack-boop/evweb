@@ -32,3 +32,8 @@ Added in the elevate pass:
 - Search/sharing tags in <head>. Before launch, change og:image to the full address of assets/share.jpg
   (for example https://yourdomain.com/assets/share.jpg), otherwise link previews may not show the image.
 - Privacy and Terms pages are not written yet and need legal review.
+
+ChargePoint-style pass:
+- Home page now runs: hero, audience selector, charging simulator, tabbed solution tiles, scroll story, Size your site, app, steps, contact.
+- "Size your site" uses assumed usage per site type (see T in bindSize, index.html). Check these assumptions with your engineers before launch.
+- Not added because there is no real content yet: customer logos, customer stories, headline statistics, certification badges. Add them when you have real ones.
