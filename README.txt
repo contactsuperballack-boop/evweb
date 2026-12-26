@@ -37,3 +37,8 @@ ChargePoint-style pass:
 - Home page now runs: hero, audience selector, charging simulator, tabbed solution tiles, scroll story, Size your site, app, steps, contact.
 - "Size your site" uses assumed usage per site type (see T in bindSize, index.html). Check these assumptions with your engineers before launch.
 - Not added because there is no real content yet: customer logos, customer stories, headline statistics, certification badges. Add them when you have real ones.
+
+Playbook:
+- PDF: assets/EVMOS-Playbook-Solar-Powered-EV-Charging-Nigeria.pdf (page #playbook, home teaser, About menu, footer).
+- To publish a new edition, replace the PDF with the same file name and update the page count, size and contents list (PBT) in index.html.
+- Downloads are direct and not tracked. To collect emails first, route the button through the contact form or a form service.
